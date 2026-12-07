@@ -44,12 +44,12 @@ function jumpToSection(id) {
   <AppLayout>
     <header class="page-intro">
       <h1>統計</h1>
-      <p>依書籍借閱日期整理這份紀錄，呈現借閱時間與選書偏好；不代表讀畢時間。</p>
+      <p>統計以閱讀日期為準。這是每本書的參考日期，可以是借書或實際閱讀的那天。</p>
     </header>
 
-    <section v-if="hasBorrowData" class="stats-overview" aria-label="借閱書籍摘要">
+    <section v-if="hasBorrowData" class="stats-overview" aria-label="閱讀紀錄摘要">
       <div v-if="topBorrowingYear" class="peak-insight">
-        <p>借閱最多的一年</p>
+        <p>閱讀紀錄最多的一年</p>
         <strong>{{ topBorrowingYear.year }} · {{ topBorrowingYear.count }} 本</strong>
       </div>
       <StatisticsSummary :items="summaryTiles" />
@@ -60,10 +60,10 @@ function jumpToSection(id) {
       :chart-component="Bar"
       :chart-data="borrowingTrendChartData"
       :chart-options="borrowingTrendChartOptions"
-      aria-label="各年借閱書籍數量長條圖"
-      title="年度借閱趨勢"
+      aria-label="各年閱讀紀錄本數長條圖"
+      title="年度閱讀趨勢"
       title-id="borrowing-trend"
-      :copy="topBorrowingYear ? '以各集或單本書的借閱日期統計；' + topBorrowingYear.year + ' 年最多，共 ' + topBorrowingYear.count + ' 本。' : '以各集或單本書的借閱日期統計。'"
+      :copy="topBorrowingYear ? topBorrowingYear.year + ' 年最多，共 ' + topBorrowingYear.count + ' 本。' : '依單本書與各分集的閱讀日期統計。'"
     />
 
     <nav v-if="hasBorrowData" class="stats-section-nav" aria-label="統計區塊快速跳轉">
@@ -78,11 +78,11 @@ function jumpToSection(id) {
       :chart-component="Bar"
       :chart-data="categoryChartData"
       :chart-options="categoryChartOptions"
-      aria-label="類型借閱書籍數量排行長條圖"
+      aria-label="各類型閱讀紀錄本數排行長條圖"
       title="類型分布"
       title-id="category-distribution"
       chart-class="bar-chart category-chart"
-      :copy="topCategory ? '依借閱書籍數量計算；最多的是' + topCategory.category + '，共 ' + topCategory.count + ' 本。' : '依借閱書籍數量計算。'"
+      :copy="topCategory ? '最多的是' + topCategory.category + '，共 ' + topCategory.count + ' 本。' : '依各類型的閱讀紀錄本數統計。'"
     />
 
     <StatisticsChartSection
@@ -111,8 +111,8 @@ function jumpToSection(id) {
     <StatisticsHeatmapSection
       v-if="hasHeatmapData"
       title-id="density-calendar"
-      title="每月借閱密度"
-      :copy="highestDensityMonth ? '每格代表一個月；' + highestDensityMonth.monthKey + ' 最多，共 ' + highestDensityMonth.count + ' 本。' : '每格代表一個月的借閱書籍數量。'"
+      title="每月閱讀紀錄"
+      :copy="highestDensityMonth ? '每格代表一個月。' + highestDensityMonth.monthKey + ' 最多，共 ' + highestDensityMonth.count + ' 本。' : '每格顯示一個月的閱讀紀錄本數。'"
       :month-labels="MONTH_LABELS"
       :years="heatmapStats"
     />
@@ -125,12 +125,12 @@ function jumpToSection(id) {
       aria-label="各年類型分布堆疊長條圖"
       title="類型與年份"
       title-id="category-timeline"
-      copy="比較每年的借閱書籍數，以及主要類型如何變化。"
+      copy="比較各年的閱讀紀錄本數與主要類型的變化。"
     />
 
     <section v-if="!hasBorrowData" class="empty-state" aria-label="統計空狀態">
       <h2 class="empty-title">目前沒有可分析的書籍資料</h2>
-      <p class="empty-copy">新增書籍資料後，這裡會顯示借閱趨勢、類型分布與每月密度。</p>
+      <p class="empty-copy">新增書籍資料後，這裡會顯示年度閱讀趨勢、類型分布與每月閱讀紀錄。</p>
     </section>
   </AppLayout>
 </template>

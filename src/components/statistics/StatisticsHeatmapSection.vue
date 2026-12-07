@@ -29,7 +29,7 @@ defineProps({
       <p class="heatmap-scroll-hint">左右滑動查看月份</p>
       <div class="heatmap-scroll">
         <table class="heatmap-table">
-          <caption class="sr-only">各年每月借閱書籍數量；顏色越亮代表數量越多</caption>
+          <caption class="sr-only">各年每月閱讀紀錄本數，顏色越亮代表本數越多</caption>
           <thead>
             <tr>
               <th scope="col">年份</th>

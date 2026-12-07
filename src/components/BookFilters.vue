@@ -77,12 +77,12 @@ const isExpanded = ref(false)
         </label>
 
         <label class="filter-field">
-          <span>起始借閱日期</span>
+          <span>起始閱讀日期</span>
           <input :value="startDate" class="control" type="date" @input="emit('update:startDate', $event.target.value)" />
         </label>
 
         <label class="filter-field">
-          <span>結束借閱日期</span>
+          <span>結束閱讀日期</span>
           <input :value="endDate" class="control" type="date" @input="emit('update:endDate', $event.target.value)" />
         </label>
       </div>

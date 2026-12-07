@@ -65,7 +65,7 @@ export function useStatistics(rawBooks, viewport) {
 
   const summaryTiles = computed(() => [
     {
-      label: '借閱書籍',
+      label: '閱讀紀錄',
       value: totalBorrowStartCount.value,
       copy: '各集與單本合計',
     },
@@ -80,7 +80,7 @@ export function useStatistics(rawBooks, viewport) {
       copy: '不同作者',
     },
     {
-      label: '年均借閱',
+      label: '年均本數',
       value: averageBorrowStartsPerYear.value,
       copy: '本／年',
     },

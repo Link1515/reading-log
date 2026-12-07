@@ -9,8 +9,8 @@ import books from '../data/generated/books.json'
 
 const collator = new Intl.Collator('zh-Hant', { sensitivity: 'base', numeric: true })
 const sortOptions = [
-  { value: 'date-desc', label: '最新借閱' },
-  { value: 'date-asc', label: '最早借閱' },
+  { value: 'date-desc', label: '閱讀日期（由近到遠）' },
+  { value: 'date-asc', label: '閱讀日期（由遠到近）' },
   { value: 'title-asc', label: '書名 A → Z' },
   { value: 'title-desc', label: '書名 Z → A' },
   { value: 'author-asc', label: '作者 A → Z' },
@@ -160,7 +160,7 @@ function resetFilters() {
         :active-count="activeFilters.length"
         @reset="resetFilters"
       />
-      <p v-if="hasInvalidDateRange" class="filter-error" role="alert">起始借閱日期不能晚於結束借閱日期，請調整日期範圍。</p>
+      <p v-if="hasInvalidDateRange" class="filter-error" role="alert">起始閱讀日期不能晚於結束閱讀日期，請調整日期範圍。</p>
 
       <div v-if="activeFilters.length" class="active-filters" aria-label="已套用的篩選條件">
         <span>已套用</span>

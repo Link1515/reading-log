@@ -46,7 +46,7 @@ watch(shouldAutoExpand, (value) => {
       </div>
 
       <div class="book-entry-date">
-        <span>{{ isSeries ? '借閱區間' : '借閱日期' }}</span>
+        <span>{{ isSeries ? '閱讀區間' : '閱讀日期' }}</span>
         <span v-if="isSeries" class="date-value">{{ dateLabel }}</span>
         <time v-else class="date-value" :datetime="book.readDate">{{ dateLabel }}</time>
       </div>

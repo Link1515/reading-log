@@ -270,7 +270,7 @@ export function createBorrowingTrendChartData(yearlyBorrowStats) {
     labels: yearlyBorrowStats.map(entry => entry.year),
     datasets: [
       {
-        label: '借閱書籍數',
+        label: '閱讀紀錄本數',
         data: yearlyBorrowStats.map(entry => entry.count),
         backgroundColor: yearlyBorrowStats.map(entry => entry.count === highestCount ? '#70c5be' : '#79b8ff'),
         borderWidth: 0,
@@ -287,7 +287,7 @@ export function createCategoryChartData(categoryStats) {
     labels: categoryStats.map(entry => entry.category),
     datasets: [
       {
-        label: '借閱書籍數',
+        label: '閱讀紀錄本數',
         data: categoryStats.map(entry => entry.count),
         backgroundColor: categoryStats.map(entry => entry.color),
         borderWidth: 0,
