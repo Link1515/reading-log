@@ -93,7 +93,7 @@
   {
     "title": "武動乾坤",
     "author": "天蠶土豆",
-    "category": "玄幻小說",
+    "category": "奇幻小說",
     "volumes": [
       {
         "volume": "1",
@@ -511,7 +511,7 @@
   {
     "title": "投資心智 : 邁向財務自由的十二則練習 風靡全美的人生增值術",
     "author": "湯恩 (Town, Danielle)",
-    "category": "投資心理",
+    "category": "投資理財",
     "readDate": "2024-11-10"
   },
   {
@@ -577,7 +577,7 @@
   {
     "title": "Clean Architecture實作篇 : 在整潔的架構上弄髒你的手",
     "author": "Tom Hombergs",
-    "category": "軟體工程",
+    "category": "程式設計",
     "readDate": "2024-09-14"
   },
   {
@@ -1124,13 +1124,13 @@
   {
     "title": "交易心態原理 : 避開思維陷阱, 克服決策障礙, 改善投資技巧的大腦革命",
     "author": "理察.彼得森(Richard L. Peterson)",
-    "category": "投資心理",
+    "category": "投資理財",
     "readDate": "2022-05-07"
   },
   {
     "title": "為什麼總是買到賠錢股? : 從「行為投資學」解析人類天生不適合交易的樂觀、自信及過度預測等交易症候群",
     "author": "詹姆斯.蒙蒂爾(James Montier)",
-    "category": "投資心理",
+    "category": "投資理財",
     "readDate": "2022-05-07"
   },
   {
@@ -1209,13 +1209,13 @@
   {
     "title": "JavaScript & jQuery : the Missing Manual國際中文版",
     "author": "David Sawyer McFarland",
-    "category": "前端開發",
+    "category": "網站開發",
     "readDate": "2021-05-01"
   },
   {
     "title": "你不能錯過的CSS指南 : 實用 × 必用 × 拿來即用的400段程式碼 + 151個範例",
     "author": "趙榮嬌、任建智",
-    "category": "前端開發",
+    "category": "網站開發",
     "readDate": "2021-04-17"
   },
   {
@@ -1250,7 +1250,7 @@
   {
     "title": "網頁程式設計 : HTML+CSS",
     "author": "陳惠貞",
-    "category": "前端開發",
+    "category": "網站開發",
     "readDate": "2021-02-10"
   },
   {
