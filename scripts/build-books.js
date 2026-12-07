@@ -8,6 +8,7 @@ const rootDir = path.resolve(__dirname, '..')
 const rawPath = path.join(rootDir, 'src', 'data', 'raw', 'books.json')
 const generatedDir = path.join(rootDir, 'src', 'data', 'generated')
 const generatedPath = path.join(generatedDir, 'books.json')
+const categoriesPath = path.join(generatedDir, 'categories.json')
 
 const collator = new Intl.Collator('zh-Hant', {
   sensitivity: 'base',
@@ -250,9 +251,11 @@ async function main() {
   })
 
   normalizedBooks.sort(sortBooks)
+  const categories = [...new Set(normalizedBooks.map((book) => book.category))].sort(collator.compare)
 
   await mkdir(generatedDir, { recursive: true })
   await writeFile(generatedPath, `${JSON.stringify(normalizedBooks, null, 2)}\n`, 'utf8')
+  await writeFile(categoriesPath, `${JSON.stringify(categories, null, 2)}\n`, 'utf8')
 }
 
 main().catch((error) => {
